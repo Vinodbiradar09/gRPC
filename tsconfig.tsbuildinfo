@@ -1,0 +1,1 @@
+{"root":["./src/grpc.ts","./src/index.ts","./src/protogenerated/addressbookservice.ts","./src/protogenerated/getpersonbynamerequest.ts","./src/protogenerated/person.ts","./src/protogenerated/a.ts"],"version":"5.9.3"}
